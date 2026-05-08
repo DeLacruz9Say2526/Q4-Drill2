@@ -1,0 +1,34 @@
+body {
+background-image: url('bg.jpg');
+background-size: cover;
+background-attachment: fixed;}
+
+#MD{
+  display: flex;
+  background-color: rgb(43, 26, 60);
+  color: rgb(226, 200, 255);
+  padding: 10px;
+  border-radius: 10px;
+  width: 700px;
+  height: 350px;
+  margin-top: 225px;
+
+}
+
+#checkBtn{
+    background-color: rgb(226, 200, 255);
+    color: rgb(43, 26, 60);
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#SD{
+    padding: 10px;
+}
+
+#logo{
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    margin: auto;
+}
